@@ -25,7 +25,7 @@
         <mat-icon class="leading-none">location_on</mat-icon>
       </div>
       <div>
-        <h4 class="text-sm font-semibold text-slate-100">Coordinates</h4>
+        <h4 class="text-sm font-semibold text-slate-100" i18n="Coordinates">Coordinates</h4>
         <p class="text-xs text-slate-300 font-mono">
           {{ city.latitude }}° N, {{ city.longitude }}° E
         </p>
@@ -34,7 +34,8 @@
 
     <mat-divider />
 
-    <h4 class="text-sm font-bold text-slate-300 mb-3 mt-6 uppercase tracking-wider">Top Landmarks</h4>
+    <h4 class="text-sm font-bold text-slate-300 mb-3 mt-6 uppercase tracking-wider" i18n="Top Landmarks">Top Landmarks
+    </h4>
     <mat-chip-set aria-label="City Landmarks">
       @for (landmark of city.landmarks; track landmark) {
       <mat-chip>
@@ -49,12 +50,13 @@
 
   <div class="mt-auto pb-6 pl-6 pr-6">
     <div class="flex gap-2">
-
       <button mat-flat-button color="primary" class="flex-1 rounded-xl py-6">
-        <mat-icon>map</mat-icon> View Map
+        <mat-icon>map</mat-icon>
+        <span i18n="View Map">View Map</span>
       </button>
       <button mat-stroked-button class="flex-1 rounded-xl py-6">
-        <mat-icon>flight_takeoff</mat-icon> Book Trip
+        <mat-icon>flight_takeoff</mat-icon>
+        <span i18n="Book Trip">Book Trip</span>
       </button>
     </div>
   </div>

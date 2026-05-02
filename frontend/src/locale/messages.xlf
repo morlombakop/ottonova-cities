@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="3268010598838089214" datatype="html">
+        <source> Explore Destinations </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/cities.component.html</context>
+          <context context-type="linenumber">5,7</context>
+        </context-group>
+        <note priority="1" from="description">Cities header</note>
+      </trans-unit>
+      <trans-unit id="8555362763642127361" datatype="html">
+        <source>Discover the world&apos;s most iconic cities and landmarks. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/cities.component.html</context>
+          <context context-type="linenumber">7,11</context>
+        </context-group>
+        <note priority="1" from="description">Cities subheader</note>
+      </trans-unit>
+      <trans-unit id="128134513680051799" datatype="html">
+        <source>Failed to load cities. Please try again later.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/cities.component.html</context>
+          <context context-type="linenumber">21,26</context>
+        </context-group>
+        <note priority="1" from="description">Failed to load cities</note>
+        <note priority="1" from="meaning">Load Cities Error</note>
+      </trans-unit>
+      <trans-unit id="6964661924852343324" datatype="html">
+        <source>No cities found.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/cities.component.html</context>
+          <context context-type="linenumber">35,38</context>
+        </context-group>
+        <note priority="1" from="description">No cities loaded</note>
+        <note priority="1" from="meaning">No Cities</note>
+      </trans-unit>
+      <trans-unit id="6234386085176180250" datatype="html">
+        <source>Coordinates</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/city-card/city-card.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+        <note priority="1" from="description">Coordinates</note>
+      </trans-unit>
+      <trans-unit id="7224914927042823673" datatype="html">
+        <source>Top Landmarks </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/city-card/city-card.component.html</context>
+          <context context-type="linenumber">37,39</context>
+        </context-group>
+        <note priority="1" from="description">Top Landmarks</note>
+      </trans-unit>
+      <trans-unit id="2177194222940999235" datatype="html">
+        <source>View Map</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/city-card/city-card.component.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+        <note priority="1" from="description">View Map</note>
+      </trans-unit>
+      <trans-unit id="8036080392611351953" datatype="html">
+        <source>Book Trip</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/cities/city-card/city-card.component.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+        <note priority="1" from="description">Book Trip</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
