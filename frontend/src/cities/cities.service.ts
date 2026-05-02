@@ -8,7 +8,6 @@ import type { City } from './cities.model';
 export class CityService {
   private readonly baseApiUrl = environment.apiUrl;
 
-  // Using httpResource to automatically fetch and expose a signal
   citiesResource = httpResource<City[]>(() => ({
     url: `${this.baseApiUrl}/cities`,
     method: 'GET'

@@ -17,7 +17,7 @@
     <!-- Error State -->
     @if (cityService.citiesResource.error()) {
     <div class="text-center text-red-500 py-10">
-        <p>Failed to load cities. Please try again later.</p>
+        <p i18n="Load Cities Error|Failed to load cities">Failed to load cities. Please try again later.</p>
     </div>
     }
 
@@ -31,7 +31,7 @@
             </div>
             } @empty {
             <div class="col-span-full text-center py-20">
-                <p class="text-slate-400">No cities found.</p>
+                <p class="text-slate-400" i18n="No Cities|No cities loaded">No cities found.</p>
             </div>
             }
         </div>
