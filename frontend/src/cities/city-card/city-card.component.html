@@ -1,4 +1,4 @@
-<mat-card class="max-w-md mx-auto overflow-hidden rounded-2xl shadow-lg border-none">
+<mat-card class="h-full flex flex-col max-w-md mx-auto overflow-hidden rounded-2xl shadow-lg border-none">
   <div class="relative h-48 bg-blue-600 overflow-hidden">
     <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
     <img src="{{city.img_source}}" alt="Sydney" class="w-full h-full object-cover" />
@@ -8,7 +8,7 @@
     </div>
   </div>
 
-  <mat-card-content class="p-6">
+  <div class="flex-grow p-6 flex flex-col">
     <div class="grid grid-cols-2 gap-4 mb-6">
       <div class="flex flex-col p-3 bg-white rounded-xl shadow-sm border border-slate-100">
         <span class="text-xs text-slate-500 uppercase font-semibold">Population</span>
@@ -25,8 +25,8 @@
         <mat-icon class="leading-none">location_on</mat-icon>
       </div>
       <div>
-        <h4 class="text-sm font-semibold text-slate-300">Coordinates</h4>
-        <p class="text-xs text-slate-100 font-mono">
+        <h4 class="text-sm font-semibold text-slate-100">Coordinates</h4>
+        <p class="text-xs text-slate-300 font-mono">
           {{ city.latitude }}° N, {{ city.longitude }}° E
         </p>
       </div>
@@ -35,7 +35,7 @@
     <mat-divider />
 
     <h4 class="text-sm font-bold text-slate-300 mb-3 mt-6 uppercase tracking-wider">Top Landmarks</h4>
-    <mat-chip-set aria-label="City Landmarks" class="mb-6">
+    <mat-chip-set aria-label="City Landmarks">
       @for (landmark of city.landmarks; track landmark) {
       <mat-chip>
         <div class="flex items-center gap-1">
@@ -45,8 +45,11 @@
       </mat-chip>
       }
     </mat-chip-set>
+  </div>
 
+  <div class="mt-auto pb-6 pl-6 pr-6">
     <div class="flex gap-2">
+
       <button mat-flat-button color="primary" class="flex-1 rounded-xl py-6">
         <mat-icon>map</mat-icon> View Map
       </button>
@@ -54,5 +57,5 @@
         <mat-icon>flight_takeoff</mat-icon> Book Trip
       </button>
     </div>
-  </mat-card-content>
+  </div>
 </mat-card>

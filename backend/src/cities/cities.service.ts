@@ -5,6 +5,6 @@ import type { City } from './cities.type';
 @Injectable()
 export class CitiesService {
   getCities(): City[] {
-    return cities as City[];
+    return cities;
   }
 }

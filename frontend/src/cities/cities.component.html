@@ -1,11 +1,39 @@
-<h1>Cities Components</h1>
-<div>
-    <app-city-card [city]="city" />
-    <!-- <app-city-card [city]="city" />
-    <app-city-card [city]="city" />
-    <app-city-card [city]="city" />
-    <app-city-card [city]="city" />
-    <app-city-card [city]="city" />
-    <app-city-card [city]="city" />
-    <app-city-card [city]="city" /> -->
+<div class="min-h-screen p-6 md:p-12">
+    <!-- Page Header -->
+    <header class="max-w-7xl mx-auto mb-10">
+        <h1 class="text-4xl font-extrabold text-slate-100 tracking-tight">
+            Explore Destinations
+        </h1>
+        <p class="text-slate-300 mt-2">Discover the world's most iconic cities and landmarks.</p>
+    </header>
+
+    <!-- Responsive Grid -->
+    <main class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+            <!-- Loading State -->
+            @if (cityService.citiesResource.status() === 'loading') {
+            <div class="flex justify-center py-20">
+                <mat-spinner diameter="50"></mat-spinner>
+            </div>
+            }
+
+            <!-- Error State -->
+            @if (cityService.citiesResource.error()) {
+            <div class="text-center text-red-500 py-10">
+                <p>Failed to load cities. Please try again later.</p>
+            </div>
+            }
+
+            <!-- Grid of Cards -->
+            @for (city of cityService.citiesResource.value(); track city.name) {
+            <div class="transform transition-all duration-300 hover:-translate-y-2">
+                <app-city-card [city]="city"></app-city-card>
+            </div>
+            } @empty {
+            <div class="col-span-full text-center py-20">
+                <p class="text-slate-400">No cities found.</p>
+            </div>
+            }
+        </div>
+    </main>
 </div>

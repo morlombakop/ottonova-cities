@@ -1,17 +1,6 @@
-
 <main class="main">
-  <mat-toolbar color="primary">
-    <!-- use translations here please -->
-  <span>Ottonova Cities App</span>
-  <span class="spacer"></span>
-</mat-toolbar>
-
-<div class="content">
-  <mat-card>
-    <mat-card-content>Dark mode is currently {{ isDarkMode ? 'ON' : 'OFF' }}</mat-card-content>
-  </mat-card>
-
-  <div><app-cities/></div>
-</div>
+  <div class="content">
+    <app-cities />
+  </div>
 </main>
 <router-outlet />

@@ -30,6 +30,7 @@ async function bootstrap() {
   SwaggerModule.setup('docs', app, documentFactory);
 
   const port = configService.getOrThrow('port', { infer: true });
+  app.enableCors();
   await app.listen(port);
 
   const url = configService.getOrThrow('baseUrl', { infer: true });

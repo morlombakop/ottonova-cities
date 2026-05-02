@@ -8,4 +8,5 @@ export type City = {
   population: string;
   founded: string;
   landmarks: string[];
+  img_source: string;
 };

@@ -3,7 +3,7 @@
     "name": "Sydney",
     "name_native": "Sydney",
     "country": "Australia",
-    "continent": "Australia",
+    "continent": "Oceania",
     "latitude": "-33.865143",
     "longitude": "151.209900",
     "population": "5312000",
@@ -12,7 +12,8 @@
       "Sydney Opera House",
       "Sydney Harbour Bridge",
       "Queen Victoria Building"
-    ]
+    ],
+    "img_source": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "New York City",
@@ -27,7 +28,8 @@
       "Chrysler Building",
       "Brooklyn Bridge",
       "Madison Square Garden"
-    ]
+    ],
+    "img_source": "https://plus.unsplash.com/premium_photo-1694475364942-b755ad751a40?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Madrid",
@@ -38,7 +40,8 @@
     "longitude": "-3.703790",
     "population": "3223000",
     "founded": "1083",
-    "landmarks": ["Royal Palace", "Plaza Mayor", "Plaza de Cibeles"]
+    "landmarks": ["Royal Palace", "Plaza Mayor", "Plaza de Cibeles"],
+    "img_source": "https://plus.unsplash.com/premium_photo-1697729496343-32e85c0793f0?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Moscow",
@@ -49,7 +52,8 @@
     "longitude": "37.618423",
     "population": "11920000",
     "founded": "1147",
-    "landmarks": ["Saint Basil's Cathedral", "Kremlin", "Bolshoi Theatre"]
+    "landmarks": ["Saint Basil's Cathedral", "Kremlin", "Bolshoi Theatre"],
+    "img_source": "https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Tokyo",
@@ -60,7 +64,8 @@
     "longitude": "139.839478",
     "population": "13960000",
     "founded": "1603",
-    "landmarks": ["Meji Shrine", "Asakusa", "Tokyo Skytree"]
+    "landmarks": ["Meji Shrine", "Asakusa", "Tokyo Skytree"],
+    "img_source": "https://images.unsplash.com/photo-1551322120-c697cf88fbdc?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Lagos",
@@ -75,7 +80,8 @@
       "Iga Idungaran",
       "Freedom Park",
       "The Cathedral Church of Christ"
-    ]
+    ],
+    "img_source": "https://images.unsplash.com/photo-1618828665011-0abd973f7bb8?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Sao Paulo",
@@ -90,7 +96,8 @@
       "Mosteiro De Sao Bento",
       "Italian Building",
       "Farol Santander"
-    ]
+    ],
+    "img_source": "https://images.unsplash.com/photo-1645918899630-85e2f3132a84?auto=format&fit=crop&q=80&w=800"
   },
   {
     "name": "Munich",
@@ -101,6 +108,7 @@
     "longitude": "11.576124",
     "population": "1472000",
     "founded": "1158",
-    "landmarks": ["Bavaria statue", "Marienplatz", "ottonova office"]
+    "landmarks": ["Bavaria statue", "Marienplatz", "ottonova office"],
+    "img_source": "https://images.unsplash.com/photo-1649609765902-254a227dc960?auto=format&fit=crop&q=80&w=800"
   }
 ]
