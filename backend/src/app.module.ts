@@ -4,7 +4,7 @@ import { ConfigModule } from '@nestjs/config';
 import { APP_GUARD, Reflector } from '@nestjs/core';
 
 import { CitiesModule } from './cities/cities.module';
-import { ApiKeyGuard } from './common/api-key-guard';
+import { ApiKeyGuard } from './common/api-key.guard';
 import appConfig from './config/app.config';
 
 @Module({
